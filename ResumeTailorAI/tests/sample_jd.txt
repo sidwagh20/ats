@@ -1,0 +1,27 @@
+Machine Learning Engineer — Tudip Technologies, Nashik (Hybrid)
+
+We are looking for a Machine Learning Engineer to design, build, and deploy ML systems powering our AI products.
+
+Responsibilities:
+- Design and deploy machine learning models for production use cases
+- Build and maintain ETL pipelines and data preprocessing workflows
+- Collaborate with data scientists and backend engineers to integrate models into applications
+- Monitor model performance and retrain pipelines using Python and scikit-learn
+- Work with large datasets using PySpark and SQL databases (PostgreSQL)
+- Deploy models and services using Docker and CI/CD on AWS
+- Implement anomaly detection and predictive maintenance solutions for IoT telemetry
+- Write clean, well-tested Python code and REST APIs with FastAPI
+
+Requirements:
+- 2+ years of experience in machine learning or data science
+- Strong Python programming skills; experience with pandas, NumPy, scikit-learn
+- Experience with regression, classification, and time-series forecasting
+- Familiarity with Docker, Git, Linux, and cloud platforms (AWS preferred)
+- Experience deploying ML models to production
+- Bachelor degree in Computer Science, Engineering, or related field
+
+Nice to have:
+- PySpark, XGBoost, TensorFlow/PyTorch
+- MLOps tools (MLflow), Kubernetes
+- Experience with LLMs, RAG, or LangChain
+- Streamlit dashboard development
